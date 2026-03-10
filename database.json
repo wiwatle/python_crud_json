@@ -28,5 +28,15 @@
         "id": 6,
         "task": "Finish Python Project",
         "status": "Pending"
+    },
+    {
+        "id": 7,
+        "task": "Buy Coffee",
+        "status": "Pending"
+    },
+    {
+        "id": 8,
+        "task": "Finish Python Project",
+        "status": "Pending"
     }
 ]
